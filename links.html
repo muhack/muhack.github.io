@@ -1,0 +1,311 @@
+---
+layout: empty
+title: Links
+description: "I link ufficiali di MuHack, il primo hackerspace bresciano."
+permalink: /links/
+---
+<header>
+    <div class="header-inner">
+        <a href="{{ site.baseurl }}/" class="logo-area">
+            <div class="logo-img">
+                <img src="https://raw.githubusercontent.com/muhack/muhack_svg/refs/heads/master/loghi/logo.svg" alt="MuHack Logo">
+            </div>
+            <div class="site-title">MUHACK</div>
+        </a>
+        <div class="nav-area">
+            <button class="theme-toggle" id="themeToggle" aria-label="Cambia tema">
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+        </div>
+    </div>
+</header>
+
+<section class="hero" role="main" aria-label="Link MuHack" style="flex: 1; margin-bottom: -16px; background: var(--bg-hero); overflow: hidden;">
+    <canvas class="hero-canvas" id="networkCanvas"></canvas>
+    <div class="hero-left" style="background: transparent; z-index: 2;">
+        <div class="hero-title-container">
+            <div class="hero-label">Brescia, Italy — dal 2014</div>
+            <h1 class="hero-title">
+                <span class="line line-1">The First</span>
+                <span class="line line-2"><span class="scramble-text" data-text="Hackerspace">Hackerspace</span></span>
+                <span class="line line-3">in Brescia</span>
+            </h1>
+        </div>
+    </div>
+
+    <div class="hero-right" style="position: relative; z-index: 2;">
+        <div class="hero-section" style="padding-bottom: 3.5rem; color: var(--text-primary);">
+            <div class="hero-section-content">
+                <div class="hero-section-label">I nostri canali</div>
+                <nav class="posts-list" aria-label="Link social">
+                    <a href="https://www.instagram.com/hackerspace_muhack/" target="_blank" rel="noopener" class="dove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        Instagram
+                    </a>
+                    <a href="https://www.youtube.com/@MuHack" target="_blank" rel="noopener" class="dove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                        YouTube
+                    </a>
+                    <a href="https://muhack.org" target="_blank" rel="noopener" class="dove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        muhack.org
+                    </a>
+                    {% if site.telegram %}
+                    <a href="https://t.me/{{ site.telegram }}" target="_blank" rel="noopener" class="dove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        Telegram
+                    </a>
+                    {% endif %}
+                    {% if site.github-username %}
+                    <a href="https://github.com/{{ site.github-username }}" target="_blank" rel="noopener" class="dove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                    {% endif %}
+                    {% if site.facebook-username %}
+                    <a href="https://www.facebook.com/{{ site.facebook-username }}" target="_blank" rel="noopener" class="dove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        Facebook
+                    </a>
+                    {% endif %}
+                    {% if site.twitter-username %}
+                    <a href="https://twitter.com/{{ site.twitter-username }}" target="_blank" rel="noopener" class="dove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        Twitter
+                    </a>
+                    {% endif %}
+                </nav>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span>© {{ site.time | date: '%Y' }} MuHack — Brescia</span>
+        </div>
+        <div class="footer-status">
+            <span class="status-dot"></span>
+            <a href="https://status.muhack.org/" target="_blank" rel="noopener">sede.muhack.org</a>
+        </div>
+    </div>
+</footer>
+
+<script src="{{ '/assets/js/main.js' | prepend: site.baseurl }}"></script>
+<script>
+// Network animation
+const canvas = document.getElementById('networkCanvas');
+if (canvas) {
+    const ctx = canvas.getContext('2d');
+
+    let width, height, nodes = [], connections = [];
+    let lastTime = 0;
+    const frameInterval = 1000 / 30;
+
+    const config = {
+        gridSpacingX: 90,
+        gridSpacingY: 55,
+        nodeRadius: 2,
+        maxConnectionDistance: 150,
+        moveAmount: 6,
+        fadeEdge: 100,
+        cycleLength: 12,
+        fadeDuration: 2
+    };
+
+    function isDarkMode() {
+        return document.documentElement.getAttribute('data-theme') === 'dark';
+    }
+
+    function getColors() {
+        const dark = isDarkMode();
+        return {
+            nodeActive: dark ? 'rgba(230, 57, 70, 0.8)' : 'rgba(230, 57, 70, 0.5)',
+            nodeNormal: dark ? 'rgba(240, 242, 245, 0.25)' : 'rgba(26, 26, 46, 0.12)',
+            lineActive: dark ? 'rgba(0, 212, 255, 0.5)' : 'rgba(0, 212, 255, 0.25)',
+            lineNormal: dark ? 'rgba(240, 242, 245, 0.12)' : 'rgba(26, 26, 46, 0.06)'
+        };
+    }
+
+    function resize() {
+        const container = canvas.parentElement;
+        if (!container) return;
+        width = canvas.width = container.offsetWidth;
+        height = canvas.height = container.offsetHeight;
+        initNodes();
+    }
+
+    function initNodes() {
+        nodes = [];
+        connections = [];
+
+        for (let row = 0; row < Math.ceil(height / config.gridSpacingY) + 2; row++) {
+            for (let col = 0; col < Math.ceil(width / config.gridSpacingX) + 2; col++) {
+                const isoOffset = (row % 2) * (config.gridSpacingX / 2);
+                const x = col * config.gridSpacingX + isoOffset + 40 + (Math.random() - 0.5) * 20;
+                const y = row * config.gridSpacingY + 60 + (Math.random() - 0.5) * 20;
+
+                nodes.push({
+                    baseX: x, baseY: y,
+                    phase: Math.random() * Math.PI * 2,
+                    phaseY: Math.random() * Math.PI * 2,
+                    speed: 0.0004 + Math.random() * 0.0003,
+                    pulsePhase: Math.random() * Math.PI * 2,
+                    isActive: Math.random() < 0.1,
+                    fadeOffset: Math.random() * config.cycleLength
+                });
+            }
+        }
+
+        for (let i = 0; i < nodes.length; i++) {
+            for (let j = i + 1; j < nodes.length; j++) {
+                const dx = nodes[i].baseX - nodes[j].baseX;
+                const dy = nodes[i].baseY - nodes[j].baseY;
+                if (Math.sqrt(dx * dx + dy * dy) < config.maxConnectionDistance && Math.random() < 0.2) {
+                    connections.push({ from: i, to: j, pulsePhase: Math.random() * Math.PI * 2 });
+                }
+            }
+        }
+    }
+
+    function getEdgeFade(x, y) {
+        return Math.min(
+            Math.min(1, x / config.fadeEdge),
+            Math.min(1, (width - x) / config.fadeEdge),
+            Math.min(1, y / (config.fadeEdge * 0.6)),
+            Math.min(1, (height - y) / (config.fadeEdge * 0.6))
+        );
+    }
+
+    function getNodeFade(offset, time) {
+        const t = (time + offset) % config.cycleLength;
+        if (t < config.fadeDuration) return t / config.fadeDuration;
+        if (t < config.cycleLength - config.fadeDuration) return 1;
+        return 1 - (t - (config.cycleLength - config.fadeDuration)) / config.fadeDuration;
+    }
+
+    function draw(timestamp) {
+        requestAnimationFrame(draw);
+        if (document.hidden) return;
+
+        const delta = timestamp - lastTime;
+        if (delta < frameInterval) return;
+        lastTime = timestamp - (delta % frameInterval);
+
+        ctx.clearRect(0, 0, width, height);
+        const time = timestamp * 0.001;
+        const colors = getColors();
+
+        nodes.forEach(node => {
+            node.x = node.baseX + Math.sin(timestamp * node.speed + node.phase) * config.moveAmount;
+            node.y = node.baseY + Math.cos(timestamp * node.speed * 0.7 + node.phaseY) * config.moveAmount * 0.7;
+            node.fade = getNodeFade(node.fadeOffset, time) * getEdgeFade(node.x, node.y);
+        });
+
+        ctx.lineWidth = 1;
+        connections.forEach(conn => {
+            const a = nodes[conn.from], b = nodes[conn.to];
+            const fade = Math.min(a.fade, b.fade);
+            if (fade < 0.05) return;
+
+            const pulse = (Math.sin(time * 2 + conn.pulsePhase) + 1) * 0.5;
+            const isActive = (a.isActive || b.isActive) && pulse > 0.7;
+
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(b.x, b.y);
+            ctx.globalAlpha = fade;
+            ctx.strokeStyle = isActive ? colors.lineActive : colors.lineNormal;
+            ctx.stroke();
+            ctx.globalAlpha = 1;
+        });
+
+        nodes.forEach(node => {
+            if (node.fade < 0.05) return;
+
+            const pulse = (Math.sin(time * 3 + node.pulsePhase) + 1) * 0.5;
+            const radius = node.isActive ? config.nodeRadius + pulse * 1.5 : config.nodeRadius;
+
+            ctx.beginPath();
+            ctx.arc(node.x, node.y, radius, 0, Math.PI * 2);
+            ctx.globalAlpha = node.fade;
+            ctx.fillStyle = node.isActive ? colors.nodeActive : colors.nodeNormal;
+            ctx.fill();
+            ctx.globalAlpha = 1;
+        });
+    }
+
+    window.addEventListener('resize', resize);
+    resize();
+    requestAnimationFrame(draw);
+}
+
+// Text scramble
+class TextScramble {
+    constructor(el) {
+        this.el = el;
+        this.chars = '!<>-_\\/[]{}—=+*^?#μ@';
+        this.originalText = el.getAttribute('data-text');
+        this.isAnimating = false;
+        this.update = this.update.bind(this);
+    }
+
+    setText(newText) {
+        if (this.isAnimating) return;
+        this.isAnimating = true;
+        this.queue = [];
+
+        for (let i = 0; i < newText.length; i++) {
+            const start = Math.floor(Math.random() * 30);
+            const end = start + Math.floor(Math.random() * 40) + 20;
+            this.queue.push({ from: this.originalText[i] || '', to: newText[i], start, end });
+        }
+
+        cancelAnimationFrame(this.frameRequest);
+        this.frame = 0;
+        this.update();
+    }
+
+    update() {
+        let output = '', complete = 0;
+
+        for (let i = 0; i < this.queue.length; i++) {
+            let { from, to, start, end, char } = this.queue[i];
+
+            if (this.frame >= end) {
+                complete++;
+                output += `<span class="char">${to}</span>`;
+            } else if (this.frame >= start) {
+                if (!char || Math.random() < 0.15) {
+                    char = this.chars[Math.floor(Math.random() * this.chars.length)];
+                    this.queue[i].char = char;
+                }
+                output += `<span class="char scrambling">${char}</span>`;
+            } else {
+                output += `<span class="char">${from}</span>`;
+            }
+        }
+
+        this.el.innerHTML = output;
+
+        if (complete === this.queue.length) {
+            this.isAnimating = false;
+        } else {
+            this.frameRequest = requestAnimationFrame(this.update);
+            this.frame++;
+        }
+    }
+}
+
+const scrambleEl = document.querySelector('.scramble-text');
+if (scrambleEl) {
+    const fx = new TextScramble(scrambleEl);
+    const text = scrambleEl.getAttribute('data-text');
+
+    setTimeout(() => fx.setText(text), 800);
+    setInterval(() => fx.setText(text), 12000);
+    scrambleEl.parentElement.addEventListener('mouseenter', () => fx.setText(text));
+}
+</script>
